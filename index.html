@@ -41,6 +41,12 @@
     <span class="pill" id="camStatus">Démarrage…</span>
     <button class="pill" id="camSettingsBtn">🎛 Réglages</button>
   </div>
+  <div class="overlay bottom cambar">
+    <button class="pill hidden" id="clipsBtn">🎞 0</button>
+    <button id="recBtn" aria-label="Enregistrer"></button>
+    <span class="pill hidden" id="recPill"></span>
+  </div>
+  <div class="panel hidden" id="clipsPanel"></div>
   <div class="panel hidden" id="camPanel"></div>
   <div class="center hidden" id="camStart">
     <button id="camStartBtn" class="big">Démarrer la caméra</button>
@@ -61,7 +67,9 @@
     <button class="pill hidden" id="monCamBtn">🎛 Caméra</button>
   </div>
   <div class="panel hidden" id="monPanel"></div>
+  <span class="pill hidden" id="monRecPill"></span>
   <div class="overlay bottom" id="monButtons">
+    <button class="pill hidden recpill" id="monRecBtn">● REC</button>
     <button class="pill" id="btnMirror">Miroir</button>
     <button class="pill" id="btnRotate">180°</button>
     <button class="pill" id="btnFit">Remplir</button>

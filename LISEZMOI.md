@@ -52,6 +52,15 @@ Bouton **🎛 Réglages** sur l'iPhone qui filme, ou **🎛 Caméra** sur n'impo
 
 Limites de Safari (pas de la page) : il ne permet pas de choisir la balance des blancs en Kelvin, ni l'exposition manuelle (vitesse, ISO). La page affiche ces réglages automatiquement le jour où Safari les autorise. Seuls les réglages disponibles sur l'appareil sont affichés.
 
+## Enregistrer (REC / STOP)
+
+- **Sur l'iPhone qui filme** : le gros bouton rouge en bas. **Sur l'écran (iPad…)** : le bouton **● REC / ■ STOP** en bas. Les deux pilotent le même enregistrement.
+- C'est **l'iPhone qui filme qui enregistre**, en pleine qualité (pas l'image reçue par le Wi-Fi). La durée d'enregistrement et le temps restant (selon la place libre) s'affichent sur l'iPhone et sur l'écran.
+- Pendant l'enregistrement, objectif, définition et images/s sont bloqués (les changer relancerait la caméra et couperait la vidéo). Zoom, balance des blancs et exposition restent réglables.
+- **Où va la vidéo ?** D'abord dans le stockage de la page, sur l'iPhone qui filme. Bouton **🎞** sur l'iPhone > **Enregistrer** > « Enregistrer la vidéo » pour la mettre dans **Photos**, puis **Supprimer** pour libérer la place. Les vidéos restent dans la page tant qu'elles ne sont pas supprimées.
+- Si la page passe en arrière-plan (appel, verrouillage), iOS coupe la caméra : l'enregistrement s'arrête, mais tout ce qui a été filmé jusque-là est gardé.
+- Fichier en MP4 (H.264) sur iPhone. Compte environ 5 Go par heure en HD 30 i/s, et 13 Go par heure en 4K.
+
 ## Bon à savoir
 
 - **L'iPhone qui filme doit garder la page à l'écran.** iOS coupe la caméra en arrière-plan ; au retour sur la page, elle redémarre seule. La page empêche la mise en veille (iOS 16.4+). Branche-le pour les longues sessions.

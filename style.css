@@ -48,3 +48,16 @@ video.fill { object-fit: cover; }
 .sl input { flex: 1; accent-color: #0a84ff; }
 .sl output { min-width: 64px; text-align: right; font-variant-numeric: tabular-nums; }
 .na { color: #888; font-size: 13px; }
+.cambar { justify-content: center; gap: 18px; }
+#recBtn { width: 72px; height: 72px; border-radius: 50%; border: 5px solid #fff; background: transparent;
+  position: relative; padding: 0; }
+#recBtn::after { content: ''; position: absolute; inset: 6px; border-radius: 50%; background: #ff3b30; transition: all .2s; }
+#recBtn.on::after { inset: 18px; border-radius: 6px; }
+.pill.rec { background: #ff3b30; border-color: #ff3b30; font-variant-numeric: tabular-nums; }
+#monRecPill { position: absolute; z-index: 2; left: 50%; transform: translateX(-50%);
+  top: max(64px, calc(env(safe-area-inset-top) + 56px)); font-variant-numeric: tabular-nums; }
+.recpill.on { background: #ff3b30; border-color: #ff3b30; }
+.pill.attention { background: #0a84ff; border-color: #0a84ff; }
+.seg button:disabled { opacity: .35; }
+.seg button.danger { background: #5a1d1d; }
+#clipsPanel { left: 12px; right: auto; }
