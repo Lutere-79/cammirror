@@ -37,7 +37,20 @@ Le dépôt public ne contient que le code de la page, aucun code privé ni image
 
 Plusieurs écrans peuvent regarder en même temps.
 
-Sur l'écran, touche l'image pour afficher les boutons : **Miroir**, **180°**, **Remplir / Ajuster**, **Plein écran** (iPad et ordinateur). Sur l'iPhone qui filme, on choisit la qualité (540p, 720p, 1080p) ; passe en 540p si ça saccade. Le bouton ⚙︎ permet de changer le rôle d'un appareil ou de renvoyer le lien.
+Sur l'écran, touche l'image pour afficher les boutons : **Miroir**, **180°**, **Remplir / Ajuster**, **Plein écran** (iPad et ordinateur). Le bouton ⚙︎ permet de changer le rôle d'un appareil ou de renvoyer le lien.
+
+## Réglages de la caméra
+
+Bouton **🎛 Réglages** sur l'iPhone qui filme, ou **🎛 Caméra** sur n'importe quel écran connecté : c'est le même panneau, et un changement fait sur l'écran s'applique à l'iPhone qui filme. Les réglages sont **mémorisés sur l'iPhone qui filme** et repris à chaque lancement.
+
+- **Objectif** : 0,5× (ultra grand-angle), 1×, 2× (zoom sur le grand-angle), Télé (le téléobjectif, 3× ou 5× selon l'iPhone).
+- **Zoom** : curseur.
+- **Définition** : 720p, HD, 4K (4K seulement si l'iPhone le propose dans Safari ; en 4K le Wi-Fi doit être bon).
+- **Images / s** : 25, 30, 50, 60 selon ce que l'objectif accepte. La valeur réelle est affichée à côté.
+- **Balance des blancs** : Auto ou Bloquée (fige la couleur actuelle).
+- **Exposition** et **mise au point** : Auto ou Bloquée quand Safari le permet.
+
+Limites de Safari (pas de la page) : il ne permet pas de choisir la balance des blancs en Kelvin, ni l'exposition manuelle (vitesse, ISO). La page affiche ces réglages automatiquement le jour où Safari les autorise. Seuls les réglages disponibles sur l'appareil sont affichés.
 
 ## Bon à savoir
 

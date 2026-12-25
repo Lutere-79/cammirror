@@ -39,12 +39,9 @@
   <div class="overlay top">
     <button class="pill" data-action="settings">⚙︎</button>
     <span class="pill" id="camStatus">Démarrage…</span>
-    <select id="quality" class="pill">
-      <option value="540">540p fluide</option>
-      <option value="720" selected>720p</option>
-      <option value="1080">1080p net</option>
-    </select>
+    <button class="pill" id="camSettingsBtn">🎛 Réglages</button>
   </div>
+  <div class="panel hidden" id="camPanel"></div>
   <div class="center hidden" id="camStart">
     <button id="camStartBtn" class="big">Démarrer la caméra</button>
   </div>
@@ -61,7 +58,9 @@
   <div class="overlay top" id="monControls">
     <button class="pill" data-action="settings">⚙︎</button>
     <span class="pill hidden" id="monFps"></span>
+    <button class="pill hidden" id="monCamBtn">🎛 Caméra</button>
   </div>
+  <div class="panel hidden" id="monPanel"></div>
   <div class="overlay bottom" id="monButtons">
     <button class="pill" id="btnMirror">Miroir</button>
     <button class="pill" id="btnRotate">180°</button>
