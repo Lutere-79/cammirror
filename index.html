@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CamMirror">
+<meta name="theme-color" content="#000000">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>CamMirror</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Premier lancement : création du code de la maison -->
+<section id="setup" class="screen hidden">
+  <h1>CamMirror</h1>
+  <p>Ton code privé a été créé. Il relie la caméra et les écrans entre eux.</p>
+  <p class="code" id="setupCode"></p>
+  <p>Envoie ce lien (Messages, AirDrop…) à chaque appareil qui doit filmer ou regarder :</p>
+  <p class="link" id="setupLink"></p>
+  <button id="copyLink" class="big">Copier le lien</button>
+  <button id="setupContinue" class="big secondary">Continuer sur cet appareil</button>
+</section>
+
+<!-- Choix du rôle (une seule fois par appareil) -->
+<section id="choose" class="screen hidden">
+  <h1>Cet appareil sert à…</h1>
+  <button id="pickCamera" class="big">📷 Filmer<br><small>caméra arrière</small></button>
+  <button id="pickMonitor" class="big">🖥️ Regarder<br><small>afficher l'image</small></button>
+  <p class="hint">Ce choix est retenu. Tu pourras le changer avec le bouton ⚙︎.</p>
+</section>
+
+<!-- Caméra (iPhone qui filme) -->
+<section id="camera" class="screen hidden">
+  <video id="localVideo" autoplay playsinline muted></video>
+  <div class="overlay top">
+    <button class="pill" data-action="settings">⚙︎</button>
+    <span class="pill" id="camStatus">Démarrage…</span>
+    <select id="quality" class="pill">
+      <option value="540">540p fluide</option>
+      <option value="720" selected>720p</option>
+      <option value="1080">1080p net</option>
+    </select>
+  </div>
+  <div class="center hidden" id="camStart">
+    <button id="camStartBtn" class="big">Démarrer la caméra</button>
+  </div>
+</section>
+
+<!-- Écran (iPad, autre iPhone, ordinateur) -->
+<section id="monitor" class="screen hidden">
+  <video id="remoteVideo" autoplay playsinline muted></video>
+  <div class="center" id="monWaiting">
+    <div class="spinner"></div>
+    <p id="monStatus">Connexion…</p>
+    <p class="hint">Sur l'iPhone qui filme, ouvre CamMirror.</p>
+  </div>
+  <div class="overlay top" id="monControls">
+    <button class="pill" data-action="settings">⚙︎</button>
+    <span class="pill hidden" id="monFps"></span>
+  </div>
+  <div class="overlay bottom" id="monButtons">
+    <button class="pill" id="btnMirror">Miroir</button>
+    <button class="pill" id="btnRotate">180°</button>
+    <button class="pill" id="btnFit">Remplir</button>
+    <button class="pill" id="btnFull">Plein écran</button>
+  </div>
+</section>
+
+<!-- Réglages -->
+<section id="settings" class="screen hidden">
+  <h1>Réglages</h1>
+  <button id="switchRole" class="big">Changer le rôle de cet appareil</button>
+  <button id="shareLink" class="big secondary">Copier le lien pour un autre appareil</button>
+  <p class="hint">Code : <span id="settingsCode"></span></p>
+  <button id="closeSettings" class="big secondary">Fermer</button>
+</section>
+
+<script src="peerjs.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
